@@ -1,0 +1,220 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #252525;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: white;
+}
+
+.logo {
+    color: #e76f51;
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 8%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: #e76f51;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #e76f51;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* Services */
+.services {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.services h2,
+.about h2,
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-text {
+    margin-bottom: 35px;
+}
+
+.service-container {
+    display: flex;
+    gap: 25px;
+}
+
+.service-card {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 20px;
+    background-color: #fffaf5;
+    border-radius: 12px;
+    border: 1px solid #eee;
+}
+
+.service-card h3 {
+    color: #e76f51;
+    margin-bottom: 12px;
+}
+
+/* About */
+.about {
+    padding: 70px 12%;
+    text-align: center;
+}
+
+/* Contact */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fce9df;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background-color: #252525;
+    color: white;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 45px 6%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+
+    .services {
+        padding: 50px 6%;
+    }
+
+    .about {
+        padding: 50px 7%;
+    }
+
+    .services h2,
+    .about h2,
+    .contact h2 {
+        font-size: 27px;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 400px) {
+
+    .nav-links {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        padding: 35px 5%;
+    }
+}
